@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7d9f4ee74f3596f0b25c2d8e230ba996",
+    "content-hash": "43c2b7a6be2fba4f05813dba2f7659fa",
     "packages": [
         {
             "name": "algolia/places",
@@ -12949,6 +12949,77 @@
             }
         },
         {
+            "name": "drupal/sqlsrv",
+            "version": "5.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/sqlsrv.git",
+                "reference": "5.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/sqlsrv-5.0.2.zip",
+                "reference": "5.0.2",
+                "shasum": "da155191f7bf85ed40fdbe86f80bded4d9b3aee8"
+            },
+            "require": {
+                "drupal/core": "^10.3 || ^11"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "5.0.2",
+                    "datestamp": "1789011559",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Drupal\\Tests\\sqlsrv\\": "tests/src/"
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Kevin Nowaczyk",
+                    "homepage": "https://github.com/Beakerboy",
+                    "role": "Lead Developer"
+                },
+                {
+                    "name": "David Garcia",
+                    "homepage": "https://www.drupal.org/user/2355486",
+                    "role": "Contributor"
+                },
+                {
+                    "name": "daffie",
+                    "homepage": "https://www.drupal.org/user/116368"
+                },
+                {
+                    "name": "damien tournoud",
+                    "homepage": "https://www.drupal.org/user/22211"
+                },
+                {
+                    "name": "david_garcia",
+                    "homepage": "https://www.drupal.org/user/696200"
+                },
+                {
+                    "name": "pstewart",
+                    "homepage": "https://www.drupal.org/user/2491114"
+                }
+            ],
+            "description": "Driver for SQL Server and SQL Azure",
+            "homepage": "https://www.drupal.org/project/sqlsrv",
+            "support": {
+                "source": "https://git.drupalcode.org/project/sqlsrv"
+            }
+        },
+        {
             "name": "drupal/stable",
             "version": "2.1.0",
             "source": {
@@ -25244,9 +25315,9 @@
     "platform": {
         "php": ">=8.3"
     },
-    "platform-dev": {},
+    "platform-dev": [],
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.6.0"
 }
