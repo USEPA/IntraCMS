@@ -1,0 +1,70 @@
+uuid: 1df36313-4de3-43d2-814b-5cc3f28814c5
+langcode: en
+status: true
+dependencies:
+  config:
+    - group_content_menu.group_content_menu_type.webareamenu
+  module:
+    - block_in_page_not_found
+    - group_content_menu
+    - node
+    - system
+  theme:
+    - epa_intranet_2
+id: epa_intranet_2_webareamenu
+theme: epa_intranet_2
+region: sidebar_first
+weight: -24
+provider: null
+plugin: 'group_content_menu:webareamenu'
+settings:
+  id: 'group_content_menu:webareamenu'
+  label: 'Web Area Menu'
+  label_display: '0'
+  provider: group_content_menu
+  context_mapping:
+    group: '@group.group_route_context:group'
+  level: 1
+  depth: 0
+  expand_all_items: false
+  relative_visibility: false
+  theme_hook_suggestion: ''
+visibility:
+  page_not_found_request:
+    id: page_not_found_request
+    negate: false
+    page_not_found: false
+  group_content_menu:
+    id: group_content_menu
+    negate: false
+    context_mapping:
+      group: '@group.group_route_context:group'
+    type: webareamenu
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/web-areas/*\r\n/group/*/menus\r\n/group/*/revisions\r\n/group/*/taxonomy\r\n/group/*/member/*"
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      article: article
+      blog_post: blog_post
+      book: book
+      form: form
+      grants_policy_issuances_gpis_: grants_policy_issuances_gpis_
+      hr_advisories_and_bulletins: hr_advisories_and_bulletins
+      interagency_policy_issuance_ipi_: interagency_policy_issuance_ipi_
+      organizational_policy: organizational_policy
+      page: page
+      policy: policy
+      policy_delegation: policy_delegation
+      policy_notice: policy_notice
+      qapp: qapp
+      quiz: quiz
+      re_delegation: re_delegation
+      sop: sop
+      transmittal_notce: transmittal_notce
+      webform: webform

@@ -4,21 +4,21 @@ status: true
 dependencies:
   config:
     - group.type.form
+    - user.role.system_editor
   enforced:
     config:
       - user.role.system_editor
 id: form-30cda0a61
 label: 'System Editor'
 weight: -7
-internal: true
-audience: outsider
+admin: false
+scope: outsider
+global_role: system_editor
 group_type: form
-permissions_ui: false
 permissions:
+  - 'access content overview'
   - 'access group_media overview'
-  - 'access group_menu overview'
   - 'access group_node overview'
-  - 'access group_taxonomy overview'
   - 'administer members'
   - 'create group_media:audio_file entity'
   - 'create group_media:document entity'
@@ -70,8 +70,6 @@ permissions:
   - 'update any group_node:page entity'
   - 'update any group_node:quiz entity'
   - 'update any group_node:webform entity'
-  - 'update group_menu:menu entity'
-  - 'update group_taxonomy entity'
   - 'update own group_media:audio_file entity'
   - 'update own group_media:document entity'
   - 'update own group_media:image entity'
@@ -138,7 +136,6 @@ permissions:
   - 'view group_media:image entity'
   - 'view group_media:remote_video entity'
   - 'view group_membership content'
-  - 'view group_menu:menu entity'
   - 'view group_node:article entity'
   - 'view group_node:blog_post entity'
   - 'view group_node:book entity'
@@ -147,7 +144,6 @@ permissions:
   - 'view group_node:page entity'
   - 'view group_node:quiz entity'
   - 'view group_node:webform entity'
-  - 'view group_taxonomy entity'
   - 'view latest version'
   - 'view unpublished group_media:audio_file entity'
   - 'view unpublished group_media:document entity'
