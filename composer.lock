@@ -228,9 +228,10 @@
         {
             "name": "ckeditor-plugin/fakeobjects",
             "version": "4.16.2",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/fakeobjects/releases/fakeobjects_4.16.2.zip"
+            "source": {
+                "type": "git",
+                "url": "https://github.com/drupal-ckeditor-libraries-group/fakeobjects.git",
+                "reference": "4.16.2"
             },
             "require": {
                 "composer/installers": "^1.9.0"
@@ -240,9 +241,10 @@
         {
             "name": "ckeditor-plugin/iframe",
             "version": "4.16.2",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/iframe/releases/iframe_4.16.2.zip"
+            "source": {
+                "type": "git",
+                "url": "https://github.com/drupal-ckeditor-libraries-group/iframe.git",
+                "reference": "4.16.2"
             },
             "require": {
                 "composer/installers": "^1.9.0"
@@ -252,9 +254,10 @@
         {
             "name": "ckeditor-plugin/liststyle",
             "version": "4.17.1",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/liststyle/releases/liststyle_4.17.1.zip"
+            "source": {
+                "type": "git",
+                "url": "https://github.com/drupal-ckeditor-libraries-group/liststyle.git",
+                "reference": "4.17.1"
             },
             "require": {
                 "composer/installers": "^1.9.0"
@@ -264,9 +267,10 @@
         {
             "name": "ckeditor-plugin/templates",
             "version": "4.16.2",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/templates/releases/templates_4.16.2.zip"
+            "source": {
+                "type": "git",
+                "url": "https://github.com/drupal-ckeditor-libraries-group/templates.git",
+                "reference": "4.16.2"
             },
             "require": {
                 "composer/installers": "^1.9.0"
@@ -276,9 +280,10 @@
         {
             "name": "ckeditor/resize",
             "version": "4.13.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/resize/releases/resize_4.13.0.zip"
+            "source": {
+                "type": "git",
+                "url": "https://github.com/drupal-ckeditor-libraries-group/resize.git",
+                "reference": "4.13.0"
             },
             "type": "drupal-library"
         },
@@ -12996,6 +13001,77 @@
             }
         },
         {
+            "name": "drupal/sqlsrv",
+            "version": "5.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/sqlsrv.git",
+                "reference": "5.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/sqlsrv-5.0.2.zip",
+                "reference": "5.0.2",
+                "shasum": "da155191f7bf85ed40fdbe86f80bded4d9b3aee8"
+            },
+            "require": {
+                "drupal/core": "^10.3 || ^11"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "5.0.2",
+                    "datestamp": "1789011559",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Drupal\\Tests\\sqlsrv\\": "tests/src/"
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Kevin Nowaczyk",
+                    "homepage": "https://github.com/Beakerboy",
+                    "role": "Lead Developer"
+                },
+                {
+                    "name": "David Garcia",
+                    "homepage": "https://www.drupal.org/user/2355486",
+                    "role": "Contributor"
+                },
+                {
+                    "name": "daffie",
+                    "homepage": "https://www.drupal.org/user/116368"
+                },
+                {
+                    "name": "damien tournoud",
+                    "homepage": "https://www.drupal.org/user/22211"
+                },
+                {
+                    "name": "david_garcia",
+                    "homepage": "https://www.drupal.org/user/696200"
+                },
+                {
+                    "name": "pstewart",
+                    "homepage": "https://www.drupal.org/user/2491114"
+                }
+            ],
+            "description": "Driver for SQL Server and SQL Azure",
+            "homepage": "https://www.drupal.org/project/sqlsrv",
+            "support": {
+                "source": "https://git.drupalcode.org/project/sqlsrv"
+            }
+        },
+        {
             "name": "drupal/stable",
             "version": "2.1.0",
             "source": {
@@ -14892,17 +14968,17 @@
         },
         {
             "name": "drupal/webform",
-            "version": "6.3.1",
+            "version": "6.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/webform.git",
-                "reference": "6.3.1"
+                "reference": "6.3.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/webform-6.3.1.zip",
-                "reference": "6.3.1",
-                "shasum": "f737cb4e614df7f54b9bb77fe40109e7abab789b"
+                "url": "https://ftp.drupal.org/files/projects/webform-6.3.2.zip",
+                "reference": "6.3.2",
+                "shasum": "0109781672699a81ac30ddc8ab2d500050e6fed5"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11.0"
@@ -14948,8 +15024,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "6.3.1",
-                    "datestamp": "1790179518",
+                    "version": "6.3.2",
+                    "datestamp": "1796837556",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -24788,9 +24864,9 @@
     "platform": {
         "php": ">=8.3"
     },
-    "platform-dev": {},
+    "platform-dev": [],
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.6.0"
 }

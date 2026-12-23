@@ -4,9 +4,13 @@ status: true
 dependencies:
   config:
     - group.type.form
+    - user.role.authenticated
 id: form-outsider
 label: Outsider
 weight: -101
+admin: false
+scope: outsider
+global_role: authenticated
 group_type: form
 permissions:
   - 'create group_media:remote_video entity'
@@ -30,6 +34,3 @@ permissions:
   - 'view unpublished group_media:document entity'
   - 'view unpublished group_media:image entity'
   - 'view unpublished group_media:remote_video entity'
-admin: false
-scope: outsider
-global_role: authenticated

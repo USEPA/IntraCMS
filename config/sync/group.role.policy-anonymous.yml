@@ -4,9 +4,13 @@ status: true
 dependencies:
   config:
     - group.type.policy
+    - user.role.anonymous
 id: policy-anonymous
 label: Anonymous
 weight: -102
+admin: false
+scope: outsider
+global_role: anonymous
 group_type: policy
 permissions:
   - 'view group'
@@ -24,6 +28,3 @@ permissions:
   - 'view group_node:policy_notice entity'
   - 'view group_node:transmittal_notce entity'
   - 'view group_node:webform entity'
-admin: false
-scope: outsider
-global_role: anonymous

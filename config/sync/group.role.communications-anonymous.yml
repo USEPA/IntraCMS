@@ -4,9 +4,13 @@ status: true
 dependencies:
   config:
     - group.type.communications
+    - user.role.anonymous
 id: communications-anonymous
 label: Anonymous
 weight: -102
+admin: false
+scope: outsider
+global_role: anonymous
 group_type: communications
 permissions:
   - 'view group'
@@ -16,6 +20,3 @@ permissions:
   - 'view group_node:employee_profile entity'
   - 'view group_node:mass_mailer entity'
   - 'view group_node:photos_of_the_week entity'
-admin: false
-scope: outsider
-global_role: anonymous

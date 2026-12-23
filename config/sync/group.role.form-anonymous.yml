@@ -4,9 +4,13 @@ status: true
 dependencies:
   config:
     - group.type.form
+    - user.role.anonymous
 id: form-anonymous
 label: Anonymous
 weight: -102
+admin: false
+scope: outsider
+global_role: anonymous
 group_type: form
 permissions:
   - 'view group'
@@ -22,6 +26,3 @@ permissions:
   - 'view group_node:page entity'
   - 'view group_node:quiz entity'
   - 'view group_node:webform entity'
-admin: false
-scope: outsider
-global_role: anonymous
