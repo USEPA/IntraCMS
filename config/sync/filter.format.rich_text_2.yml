@@ -11,7 +11,7 @@ dependencies:
     - core.entity_view_mode.media.thumbnail
   module:
     - blazy
-    - ckeditor5_embedded_content
+    - embedded_content
     - editor
     - embedded_content
     - entity_embed
@@ -42,18 +42,6 @@ filters:
         img: img
         iframe: iframe
       use_data_uri: '0'
-  ckeditor5_embedded_content:
-    id: ckeditor5_embedded_content
-    provider: ckeditor5_embedded_content
-    status: false
-    weight: -42
-    settings: {  }
-  editor_file_reference:
-    id: editor_file_reference
-    provider: editor
-    status: true
-    weight: -49
-    settings: {  }
   embedded_content:
     id: embedded_content
     provider: embedded_content

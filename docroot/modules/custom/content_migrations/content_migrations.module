@@ -10,6 +10,7 @@ use Drupal\media\Entity\Media;
 use Drupal\migrate\Plugin\MigrateSourceInterface;
 use Drupal\migrate\Plugin\MigrationInterface;
 use Drupal\migrate\Row;
+use Drupal\Core\File\FileExists;
 
 /**
  * Implements hook_help().
@@ -82,7 +83,7 @@ function create_file_and_media(Row $row): void {
     $file_location = str_replace("public://", "https://webx.ord.epa.gov/sites/default/files/", $image_data[0]['uri']);
     $file_data = file_get_contents($file_location);
     if ($file_data) {
-      $file = file_save_data($file_data, 'public://staff/' . $file_name, FILE_EXISTS_REPLACE);
+      $file = \Drupal::service('file.repository')->writeData($file_data, 'public://staff/', FileExists::Replace);
       $media = Media::create([
           'bundle' => 'image',
           'uid' => \Drupal::currentUser()->id(),

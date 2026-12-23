@@ -9,6 +9,8 @@ use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Template\Attribute;
 use Drupal\Core\Link;
 use Drupal\Core\Url;
+use Drupal\Core\StringTranslation\ByteSizeMarkup;
+use Drupal\Core\Utility\Error;
 
 /**
  * Implements hook_library_info_alter().
@@ -87,13 +89,13 @@ function template_preprocess_epa_file_link(&$variables) {
     // Add a specific class for each and every mime type.
     'file--mime-' . strtr($mime_type, ['/' => '-', '.' => '-']),
     // Add a more general class for groups of well known MIME types.
-    'file--' . file_icon_class($mime_type),
+    'file--' . Drupal\file\IconMimeTypes::getIconClass($mime_type),
   ];
 
   // Set file classes to the options array.
   $variables['attributes'] = new Attribute($variables['attributes']);
   $variables['attributes']->addClass($classes);
-  $variables['file_size'] = format_size($file->getSize());
+  $variables['file_size'] = ByteSizeMarkup::create($file_size);
   $variables['url'] = Url::fromUri($url, $options);
   $variables['link'] = Link::fromTextAndUrl($variables['link_text'], $variables['url'])->toRenderable();
 }

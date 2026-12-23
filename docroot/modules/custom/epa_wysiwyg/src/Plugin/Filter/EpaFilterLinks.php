@@ -121,7 +121,7 @@ class EpaFilterLinks extends FilterBase implements ContainerFactoryPluginInterfa
         }
       }
       catch (\Exception $e) {
-        watchdog_exception('epa_filter_links', $e);
+        Error::logException(\Drupal::logger('epa_filter_links'), $e);
       }
     }
 
