@@ -4,7 +4,10 @@ global:
       assets/css/global.css: {}
   js:
     assets/js/global.js: {}
-
+  dependencies:
+    - core/drupal
+    - core/jquery
+    - core/once
 
 bootstrap:
   version: 4.3.1
@@ -23,4 +26,5 @@ datatables:
     //cdn.datatables.net/1.10.20/js/jquery.dataTables.min.js: {type: external, minified: true}
     assets/js/datatableInitialization.js: {}
   dependencies:
+    - core/drupal
     - core/jquery
